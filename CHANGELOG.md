@@ -6,6 +6,17 @@ All notable changes to `phil/qr-attendance` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-18
+
+### Security
+
+- The documentation no longer says that a device offline admits a signed ticket from its issue: the browser desk of
+  `phil/checkin-bundle` does not verify signed codes, and refuses offline those its manifest does not hold. A desk of
+  `phil/checkin` that runs where the network does not reach verifies them with a `RevocationList` copied before the
+  network goes. Tested after CVE-2026-127138 of pretix, a revocation bypassed offline: a ticket revoked, the network
+  cut, the scan refused from the copy; and a revocation list that cannot be read admits nobody.
+- Requires `phil/checkin` 0.3.0-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.1-alpha - 2026-12-16
 
 ### Changed
