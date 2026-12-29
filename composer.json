@@ -24,10 +24,11 @@
     "require": {
         "php": ">=8.5",
         "ext-sodium": "*",
-        "phil/checkin": "^0.3@dev",
+        "phil/checkin": "^0.4@dev",
         "psr/clock": "^1.0"
     },
     "require-dev": {
+        "phil/bench": "^0.1@dev",
         "phpunit/phpunit": "^13.4"
     },
     "suggest": {
